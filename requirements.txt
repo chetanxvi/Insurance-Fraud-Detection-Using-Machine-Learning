@@ -1,0 +1,9 @@
+gradio
+opencv-python-headless
+numpy
+torch
+torchvision
+ultralytics
+pillow
+scikit-image
+scipy
